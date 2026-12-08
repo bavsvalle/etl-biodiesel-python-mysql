@@ -41,6 +41,8 @@ O notebook [`notebooks/projeto_mp_biodiesel.ipynb`](notebooks/projeto_mp_biodies
 
 O notebook foi feito no Google Colab e também roda localmente.
 
+**Conferência:** comparei os `INSERT` de `sql/` com o CSV original (depois de padronizar caixa e acentos). As 4.745 linhas são iguais, na mesma ordem. Recalculei fora do banco os totais das views: 39.912.750 m³ no total, 69,3% de óleo de soja e 82,8% em Sul e Centro-Oeste, os mesmos números do resultado acima. A conferência foi feita sobre os scripts, sem executar as views no MySQL.
+
 ### 3. Armazenamento em Banco de Dados (MySQL)
 
 Os scripts de [`sql/`](sql) criam o banco `biocombustiveis`, as tabelas, os dados e as views.
