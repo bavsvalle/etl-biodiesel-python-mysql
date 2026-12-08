@@ -213,4 +213,4 @@ Notas:
 
 - [supervised-learning-biodiesel-regressao](https://github.com/bavsvalle/supervised-learning-biodiesel-regressao): regressão linear múltipla sobre os mesmos dados.
 - [unsupervised-learning-biodiesel-acm](https://github.com/bavsvalle/unsupervised-learning-biodiesel-acm): K-means e Análise de Correspondência Múltipla (ACM) sobre os mesmos dados.
-- [unsupervised-learning-clustering](https://github.com/bavsvalle/unsupervised-learning-clustering): clusterização hierárquica e K-means sobre os mesmos dados.
+- [unsupervised-learning-biodiesel-clustering](https://github.com/bavsvalle/unsupervised-learning-biodiesel-clustering): clusterização hierárquica e K-means sobre os mesmos dados.
